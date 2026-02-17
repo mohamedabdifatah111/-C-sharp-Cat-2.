@@ -1,0 +1,19 @@
+﻿@model StudentApplication.Models.Student
+
+<div class="container">
+    <h2>Application Submitted Successfully!</h2>
+    <hr />
+
+    <div class="row">
+        <div class="col-md-6">
+            <p><strong>Registration ID:</strong> @Model.Id</p>
+            <p><strong>Full Name:</strong> @Model.FullName</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+            <p><strong>Course:</strong> @Model.Course</p>
+            <p><strong>Age:</strong> @Model.Age</p>
+        </div>
+    </div>
+
+    <hr />
+    <a asp-action="Apply" class="btn btn-secondary">Add Another Student</a>
+</div>
